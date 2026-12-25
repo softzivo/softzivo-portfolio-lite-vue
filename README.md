@@ -2,6 +2,10 @@
 
 A portfolio for developers, built with Vue 3.5, Vite 8 and Tailwind CSS 4. One line runs from the harbour at the top down through your work, your jobs and your posts to your email address.
 
+**[Live demo](https://demo.softzivo.com/portfolio-lite-vue/)** · [Product page](https://softzivo.com/products/portfolio-lite-vue)
+
+[![The top of the home page, with a ferry in a harbour](.github/screenshot.png)](https://demo.softzivo.com/portfolio-lite-vue/)
+
 | Page | What it shows |
 | --- | --- |
 | `/` | Illustrated opening, three projects, about, experience, services, latest posts, contact |
@@ -47,6 +51,10 @@ npm run build
 ```
 
 Every page is written as a finished file, so search engines and link previews see the full text. Upload the `dist` folder to your host. The site expects to be at the root of a domain. To use a folder, such as `example.com/portfolio`, you would have to change the addresses that start with `/`.
+
+## Other versions
+
+The same design is available for [Next.js](https://github.com/softzivo/softzivo-portfolio-lite), [Angular](https://github.com/softzivo/softzivo-portfolio-lite-angular) and [Bootstrap](https://github.com/softzivo/softzivo-portfolio-lite-bootstrap).
 
 ## License
 
